@@ -9,7 +9,7 @@ license = {text = "GPL-3"}
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "httpx (>=0.28.1,<0.29.0)",
+    "httpx (>=0.29.0,<0.30.0)",
     "rich (>=15.0.0,<16.0.0)",
     "python-decouple (>=3.8,<4.0)"
 ]
